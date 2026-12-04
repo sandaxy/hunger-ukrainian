@@ -20,6 +20,10 @@
 |---|
 | ![Інвентар](screenshots/05-inventory.png) |
 
+## Завантаження
+
+Останню версію мода з трьома файлами можна завантажити на сторінці [Releases](https://github.com/sandaxy/hunger-ukrainian/releases/latest).
+
 ## Встановлення
 
 1. Закрийте гру.
