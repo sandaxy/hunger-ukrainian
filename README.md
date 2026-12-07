@@ -22,6 +22,10 @@
 |---|
 | ![Інвентар](screenshots/05-inventory.png) |
 
+| Карта: Ферма Сарла |
+|---|
+| ![Карта Ферми Сарла](screenshots/06-map-sarlat-farm.jpg) |
+
 ## Завантаження
 
 Останню версію мода з трьома файлами можна завантажити на сторінці [Releases](https://github.com/sandaxy/hunger-ukrainian/releases/latest).
