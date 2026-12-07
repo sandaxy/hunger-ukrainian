@@ -12,15 +12,15 @@
 
 | Налаштування | Вибір персонажа |
 |---|---|
-| ![Налаштування](screenshots/01-settings.png) | ![Вибір персонажа](screenshots/02-character.png) |
+| ![Налаштування](screenshots/01-settings.png) | ![Вибір персонажа](screenshots/02-character.jpg) |
 
 | Світ і квести | Діалог |
 |---|---|
-| ![Світ і квести](screenshots/03-world.png) | ![Діалог](screenshots/04-dialogue.png) |
+| ![Світ і квести](screenshots/03-world.jpg) | ![Діалог](screenshots/04-dialogue.jpg) |
 
 | Інвентар |
 |---|
-| ![Інвентар](screenshots/05-inventory.png) |
+| ![Інвентар](screenshots/05-inventory.jpg) |
 
 | Карта: Ферма Сарла |
 |---|
