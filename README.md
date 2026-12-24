@@ -46,10 +46,8 @@
 |---|---|---|---|
 | [**Базовий переклад**](https://github.com/sandaxy/hunger-ukrainian/releases/download/v1.2.4/Hunger-Windows_UA_P_BASIC.zip) | тексти, меню, компас, карти | ✅ працює | 91 МБ |
 | [Додаток: субтитри](https://github.com/sandaxy/hunger-ukrainian/releases/download/v1.2.4/Dodatok_Subtitry.zip) | субтитри до 5 роликів | ✅ працює | ~180 МБ |
-| [Додаток: плакати](https://github.com/sandaxy/hunger-ukrainian/releases/download/v1.2.4/Dodatok_Plakaty.zip) | плакат, вивіски, дитячі малюнки | 🧪 перевіряється | 4 МБ |
-| [Додаток: озвучка](https://github.com/sandaxy/hunger-ukrainian/releases/download/v1.2.4/Dodatok_Ozvuchka.zip) | 82 репліки NPC українською, голоси створено ШІ | 🧪 перевіряється | 3 МБ |
-
-> Архіви `Hunger-Windows_UA_P.zip` і `Hunger-Windows_UA_P_VOICE.zip` з релізу 1.2.4 **не використовуйте**: з архівом `_VOICE` гра лишається повністю англійською.
+| [Додаток: плакати](https://github.com/sandaxy/hunger-ukrainian/releases/download/v1.2.4/Dodatok_Plakaty.zip) | плакат, вивіски, дитячі малюнки | ✅ працює | 4 МБ |
+| [Додаток: озвучка](https://github.com/sandaxy/hunger-ukrainian/releases/download/v1.2.4/Dodatok_Ozvuchka.zip) | 82 репліки NPC українською, голоси створено ШІ | ✅ працює | 3 МБ |
 
 ## Встановлення
 
